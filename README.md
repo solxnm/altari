@@ -73,6 +73,6 @@ sudo ./flash.sh --internal Atari_Firmware.img
 
 ## Notes
 
-- Inspired by [`hiretsume/Atari-7800-Patcher`](https://github.com/hiretsume/Atari-7800-Patcher). Seriously cool project.
+- Inspired by [`hiretsume/Atari-7800-Patcher`](https://github.com/hiretsume/Atari-7800-Patcher). Cool project.
 - Built with Gemini 4 Helium. All of INTERNALS.md and most of the scripts were written by it, I just gave it my architectural oversight to make sure we didn't get any spaghetti code.
 - FLASH AT YOUR OWN RISK. Not affiliated with Atari or Plaion. All flashing is reversible, but we're not responsible if you brick it somehow. [MIT License](LICENSE).
