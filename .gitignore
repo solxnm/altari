@@ -1,0 +1,6 @@
+out/
+build_root/
+updater_tmp/
+__pycache__/
+*.img
+*.exe
